@@ -31,6 +31,12 @@ A handheld ESP32-S3 device with its own server. You speak to it, a language mode
 
 `Python` `FastAPI` `PostgreSQL` `pgvector` `Docker` `ESP32`
 
+### 🏠 Home server
+
+A Raspberry Pi at home that I manage myself: self-hosted services in Docker, remote access through Tailscale, backups, and monitoring of containers and disks. The voice assistant's server runs here too.
+
+`Raspberry Pi` `Linux` `Docker` `Tailscale`
+
 ## Languages, frameworks and tools
 
 <p align="center">
