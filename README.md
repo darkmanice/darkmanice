@@ -1,62 +1,62 @@
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+🤗;+I'm+Javier+Lorenzo!❤️;" />
-</h1>
-<div align="center">
-  <img src="https://media1.tenor.com/m/jRFZFVM8bY0AAAAC/frieren-sleeping-butterflies.gif" />
-</div>
-<h3 align="center">A "super cool" web maker from Spain</h3>
-<div>  
+<h1 align="center">Hi there! I'm Javier Lorenzo 👋</h1>
+<h3 align="center">Full-stack developer from Granada, Spain</h3>
 
-- 🌱 I'm currently learning **GraphQL&Express**
+I build web and mobile apps in **TypeScript**, from the API to the interface, and AI systems based on language models.
 
-- 🤵 Working at [**Codeko**](https://github.com/Codeko)
+- 🤵 Web developer at [**Codeko**](https://github.com/Codeko)
+- ⚙️ APIs with **Node.js, Express and Fastify**
+- 🖥️ Web apps with **React, Vue and Next.js**, and mobile apps with **React Native and Expo**
+- 🤖 **AI agents, multi-agent workflows and RAG**
+- ⚡ Fun fact: I'm always dancing
 
-- 🚧 I'm currently working on a **dungeon and dragons fan app/api**
+## What I'm building
 
-- ⚡ Fun fact **I'm always dancing.**
+These projects live in private repositories, but I'm happy to talk about them.
 
-</div>
-<br/>
-<br/>
-<div align="center">
-  <a href="https://discordapp.com/users/darkmanice#0545" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="https://t.me/javierlg2598" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="telegram logo"  />
-  </a>
-  <a href="mailto:javierlg2598@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" height="35" alt="gmail logo" />
-  </a>
-</div>
-<br/>
-<br/>
-<h3 align="left">🛠️ Languages-Frameworks-Tools 🛠️</h3>
+### 📚 Exam preparation platform
+
+A web platform for people preparing for Spanish public-service exams: practice tests, timed mock exams with the official scoring rules, spaced repetition and progress by topic. Its study tutor is designed around RAG, with answers that cite the syllabus.
+
+`TypeScript` `Fastify` `React` `PostgreSQL` `pgvector` `Docker`
+
+### 🐉 Dungeons & Dragons campaign companion
+
+A web app in English and Spanish with a searchable catalogue of races, classes, spells, items and monsters. Each game master can add custom content to a campaign.
+
+`TypeScript` `Next.js` `React` `Prisma` `PostgreSQL` `Tailwind CSS`
+
+### 🎙️ Pocket voice assistant
+
+A handheld ESP32-S3 device with its own server. You speak to it, a language model with memory and tools works out the answer, and it replies out loud.
+
+`Python` `FastAPI` `PostgreSQL` `pgvector` `Docker` `ESP32`
+
+## Languages, frameworks and tools
+
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="30" alt="graphql logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="30" alt="redux logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="30" alt="wordpress logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/magento/magento-original.svg" height="30" alt="magento logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript" title="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" title="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="PHP" title="PHP" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" title="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="Express" title="Express" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastify/fastify-original.svg" height="30" alt="Fastify" title="Fastify" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="FastAPI" title="FastAPI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React" title="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="30" alt="Vue" title="Vue" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="Next.js" title="Next.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" height="30" alt="Prisma" title="Prisma" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="30" alt="GraphQL" title="GraphQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" title="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git" />
 </p>
-<br/>
-<br/>
+
+## Contact
+
+[javierlg2598@gmail.com](mailto:javierlg2598@gmail.com) · [Telegram](https://t.me/javierlg2598)
+
 <div align="center">
-  <h2>👾 My Contributions 👾</h2>
-  <img src="https://raw.githubusercontent.com/darkmanice/darkmanice/output/snake.svg" alt="Snake animation" />
-</div>
-<br/>
-<h2 align="center">🦄 Stats 🦄</h2>
-<div style="display: flex; flex-wrap: wrap;">
-  <p style="flex: 0 0 100%;"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=darkmanice&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  /></p>
-  <p style="flex: 0 0 100%;"><img src="https://github-readme-stats.vercel.app/api?username=darkmanice&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  /></p>
+  <img src="https://raw.githubusercontent.com/darkmanice/darkmanice/output/snake.svg" alt="Snake animation of my contributions" />
 </div>
